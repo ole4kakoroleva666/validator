@@ -1,0 +1,21 @@
+{
+  "name": "ole4ka/validator",
+  "description": "Package for validating form data",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "ole4kakoroleva666",
+      "email": "zezulaolga9@gmail.com"
+    }
+  ],
+  "minimum-stability": "dev",
+  "require": {
+    "php": "^7.4 || ^8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Validator\\": "src/"
+    }
+  }
+}
